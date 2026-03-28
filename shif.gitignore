@@ -1,0 +1,12 @@
+# Environment configuration files
+.env
+*.log
+
+# XAMPP temporary files
+*.tmp
+*.swp
+
+# Files to ignore (add more if needed)
+.htaccess
+.DS_Store
+Thumbs.db
